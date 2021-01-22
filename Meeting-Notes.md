@@ -1,3 +1,8 @@
+## 26 January 2020, 10:00am (Nic, Emma)
+To discuss:
+- revisions to [IRB application](https://drive.google.com/file/d/15zlRYwUhcoECVwl0kyOYrC1R7O7H8XZe/view?usp=sharing)
+- next steps
+
 ## 8 December 2020, 10:30am (Nic, Emma)
 - discussed general motivation behind and scope of research
 - proceeding in Winter 2021 w.o. UW-structured independent study
