@@ -1,7 +1,16 @@
-## 26 January 2020, 10:00am (Nic, Emma)
-To discuss:
-- revisions to [IRB application](https://drive.google.com/file/d/15zlRYwUhcoECVwl0kyOYrC1R7O7H8XZe/view?usp=sharing)
-- next steps
+## 26 January 2020, 10:10am (Nic, Emma)
+- process to submit [IRB application](https://drive.google.com/file/d/15zlRYwUhcoECVwl0kyOYrC1R7O7H8XZe/view?usp=sharing)
+  - Emma will complete [CITI training](https://www.washington.edu/research/hsd/training/required-training/web-based-citi-training/)
+  - Emma will upload survey draft to Github for inclusion
+  - Nic will review survey draft, add consent language, submit IRB application via Zipline
+- material to consider:
+  - interactive information retrieval (IIR) research
+  - FRBR model; how expression/manifestation concepts apply to music retrieval and search strategy
+   - [relevant paper](http://d-scholarship.pitt.edu/25923/)
+  - [Peter Organisciak](https://scholar.google.com/citations?hl=en&user=RfHXG5EAAAAJ&view_op=list_works&sortby=pubdate), esp. ["Challenges and Solutions of Identifying Similarities and Duplication in Digital Libraries"](https://dl.acm.org/doi/abs/10.1145/3383583.3398586)
+- fora for this research:
+  - [ASIS&T](https://www.asist.org/am21/)
+  - [ISMIR](https://www.ismir.net/)
 
 ## 8 December 2020, 10:30am (Nic, Emma)
 - discussed general motivation behind and scope of research
