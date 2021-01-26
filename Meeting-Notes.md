@@ -6,7 +6,7 @@
 - material to consider:
   - interactive information retrieval (IIR) research
   - FRBR model; how expression/manifestation concepts apply to music retrieval and search strategy
-   - [relevant paper](http://d-scholarship.pitt.edu/25923/)
+    - [relevant paper](http://d-scholarship.pitt.edu/25923/)
   - [Peter Organisciak](https://scholar.google.com/citations?hl=en&user=RfHXG5EAAAAJ&view_op=list_works&sortby=pubdate), esp. ["Challenges and Solutions of Identifying Similarities and Duplication in Digital Libraries"](https://dl.acm.org/doi/abs/10.1145/3383583.3398586)
 - fora for this research:
   - [ASIS&T](https://www.asist.org/am21/)
