@@ -1,8 +1,11 @@
 ## 26 January 2020, 10:10am (Nic, Emma)
+
 - process to submit [IRB application](https://drive.google.com/file/d/15zlRYwUhcoECVwl0kyOYrC1R7O7H8XZe/view?usp=sharing)
   - Emma will complete [CITI training](https://www.washington.edu/research/hsd/training/required-training/web-based-citi-training/)
   - Emma will upload survey draft to Github for inclusion
+- - - Just a note https://ischooluw.co1.qualtrics.com/jfe/form/SV_09uqAIyKUEZKVUh - is a good example of how to do the consent language 
   - Nic will review survey draft, add consent language, submit IRB application via Zipline
+
 - material to consider:
   - interactive information retrieval (IIR) research
   - FRBR model; how expression/manifestation concepts apply to music retrieval and search strategy
