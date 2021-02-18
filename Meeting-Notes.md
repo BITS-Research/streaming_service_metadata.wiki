@@ -1,9 +1,14 @@
-## 26 January 2020, 10:10am (Nic, Emma)
+## 26 February 2021, 11:00am (Nic, Emma)
+- To discuss:
+  - Research questions & research instruments (will upload drafts before meeting)
+  - Timeline to launch/close survey, analyze data 
+
+## 26 January 2021, 10:10am (Nic, Emma)
 
 - process to submit [IRB application](https://drive.google.com/file/d/15zlRYwUhcoECVwl0kyOYrC1R7O7H8XZe/view?usp=sharing)
   - Emma will complete [CITI training](https://www.washington.edu/research/hsd/training/required-training/web-based-citi-training/)
   - Emma will upload survey draft to Github for inclusion
-- - - Just a note https://ischooluw.co1.qualtrics.com/jfe/form/SV_09uqAIyKUEZKVUh - is a good example of how to do the consent language 
+    - Just a note https://ischooluw.co1.qualtrics.com/jfe/form/SV_09uqAIyKUEZKVUh - is a good example of how to do the consent language 
   - Nic will review survey draft, add consent language, submit IRB application via Zipline
 
 - material to consider:
