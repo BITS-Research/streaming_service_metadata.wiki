@@ -1,6 +1,10 @@
 ## 26 February 2021, 11:00am (Nic, Emma)
 - To discuss:
   - Research questions & research instruments (will upload drafts before meeting)
+    - Draft research questions:
+      - What kinds of ‘information needs’ do classical music listeners bring to Spotify?
+      - Which metadata do classical music listeners use to retrieve the desired music?
+      - Are classical music listeners successful in their searches and satisfied with their results?
   - Timeline to launch/close survey, analyze data 
 
 ## 26 January 2021, 10:10am (Nic, Emma)
