@@ -2,7 +2,7 @@
 
 This repository will host research developed originally in LIS 570 (Research Methods) at the University of Washington, Autumn 2020.
 
-Research questions:
+Preliminary research questions:
 - Who are the classical music listeners that use Spotify?
 - How do classical music listeners locate desired content on Spotify?
 
