@@ -1,7 +1,11 @@
 ## 2 April 2021, 11:00am (Nic, Emma)
 - To discuss:
   - Survey distribution progress
+    - 115 responses received as of 4/2/21
   - Looking ahead to data analysis
+    - refine research questions and use them to guide exploratory analysis
+    - start with basic descriptive statistics, maybe chi-squared test
+    - take detailed notes throughout analysis!
 
 ## 26 February 2021, 11:00am (Nic, Emma)
 - To discuss:
