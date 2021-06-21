@@ -1,3 +1,8 @@
+## 25 June 2021, 1:00pm (Nic, Emma)
+- To discuss:
+  - Results of exploratory analysis
+  - Next steps
+
 ## 2 April 2021, 11:00am (Nic, Emma)
 - To discuss:
   - Survey distribution progress
